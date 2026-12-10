@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c120ceedd96f13b439b397013c9a6ef2, type: 3}
+  m_Name: AudioJuego
+  m_EditorClassIdentifier: Assembly-CSharp::AudioJuego
+  motorIdle: {fileID: 8300000, guid: ad6739c4b25400447a2d862d1f7295e8, type: 3}
+  aceleracion: {fileID: 8300000, guid: 0355ee02fbf97e54c8a717d14289f157, type: 3}
+  choque: {fileID: 8300000, guid: 028cb72ac62a4654e92616db897a9b0b, type: 3}
+  multa: {fileID: 8300000, guid: 7f00c6aea481b19469ab50f4a884e135, type: 3}
+  objetivo: {fileID: 8300000, guid: 7cecb97cd80db4046826ca0c108c9d3c, type: 3}
+  victoria: {fileID: 8300000, guid: edb926df9bba14e45b41707b3924a17b, type: 3}
+  advertencia: {fileID: 8300000, guid: 2cd58ebe72b36464bb25f5fdcf43403e, type: 3}
+  musicaJuego: {fileID: 8300000, guid: dfef7ef0b92fd694d9d885fadc3ddb3a, type: 3}
+  musicaMenu: {fileID: 8300000, guid: 667f9fcd7b5f62648a2c2144f6c36f5a, type: 3}
+  volumenEfectos: 0.4
+  volumenMotor: 0.3
+  volumenMusica: 1
+  inicioAceleracionSeg: 3
+  fundidoMotor: 0.25
+  pitchAceleracionMin: 0.9
+  pitchAceleracionMax: 1.25
+  pitchRalentiExtra: 0.2
+  fundidoMusica: 0.8
+  musicaAlTerminar: 0.35
+  musicaEnPausa: 0.5
+  esperaAdvertencia: 1
